@@ -1,0 +1,59 @@
+{
+  "name": "career-guidance-app",
+  "version": "1.0.0",
+  "description": "AI-powered career guidance and skill development platform",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd client && npm install",
+    "docker-build": "docker-compose build",
+    "docker-up": "docker-compose up -d",
+    "docker-down": "docker-compose down"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "passport-google-oauth20": "^2.0.0",
+    "passport-github2": "^0.1.12",
+    "mongoose": "^8.0.3",
+    "pg": "^8.11.3",
+    "sequelize": "^6.35.2",
+    "dotenv": "^16.3.1",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "multer": "^1.4.5-lts.1",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "node-cron": "^3.0.3",
+    "socket.io": "^4.7.4",
+    "natural": "^6.10.4",
+    "compromise": "^14.10.0",
+    "openai": "^4.20.1",
+    "redis": "^4.6.10",
+    "nodemailer": "^6.9.7",
+    "twilio": "^4.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "concurrently": "^8.2.2",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  },
+  "keywords": [
+    "career-guidance",
+    "ai",
+    "skill-development",
+    "gamification",
+    "education"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+} 
